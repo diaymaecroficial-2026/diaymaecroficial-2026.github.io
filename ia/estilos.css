@@ -163,9 +163,11 @@ h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: 
 .piezas h3 { margin: 0 0 4px; font-size: 1.08rem; font-weight: 600; }
 .piezas p { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); line-height: 1.5; }
 
-.videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.videos { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+.serie { margin: 0 0 16px; font-size: 1.15rem; font-weight: 600; }
+.proximo { margin: 22px 0 0; color: var(--tinta-suave); font-size: 0.92rem; }
 .video { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: start;
-  background: #F8F4EF; border: 1px solid #E2D8CE; border-radius: 18px; padding: 14px; grid-column: span 2; }
+  background: #F8F4EF; border: 1px solid #E2D8CE; border-radius: 18px; padding: 14px; }
 .video img { width: 150px; height: auto; border-radius: 12px; aspect-ratio: 9 / 16; object-fit: cover; }
 .video h3 { margin: 6px 0 6px; font-size: 1.15rem; }
 .video p { margin: 0 0 6px; color: var(--tinta-suave); font-size: 0.95rem; }
