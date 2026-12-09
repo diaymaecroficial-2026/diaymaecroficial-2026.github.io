@@ -1,0 +1,210 @@
+/* Diay Mae CR IA, borrador 2026-12-09
+   Paleta: noche cálida + naranja de Claude (decisión del usuario) + hueso de los reels */
+:root {
+  --noche: #160F0C;
+  --noche-2: #24150F;
+  --naranja: #D97757;
+  --brasa: #F2A27F;
+  --hueso: #EFE9E2;
+  --tinta: #1F1713;
+  --tinta-suave: #5E5048;
+  --texto-claro: #F6EFE9;
+  --texto-tenue: #B9A79C;
+  --ancho: 1160px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Sora", system-ui, sans-serif;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--tinta);
+  background: var(--hueso);
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--brasa); outline-offset: 3px; border-radius: 6px; }
+
+/* Barra superior */
+.barra {
+  position: absolute; inset: 0 0 auto 0; z-index: 5;
+  display: flex; align-items: center; justify-content: space-between;
+  max-width: var(--ancho); margin: 0 auto; padding: 22px 24px;
+  color: var(--texto-claro);
+}
+.marca { display: flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 600; }
+.marca img { border-radius: 50%; }
+.barra nav { display: flex; gap: 28px; font-size: 0.92rem; }
+.barra nav a { text-decoration: none; color: var(--texto-tenue); }
+.barra nav a:hover { color: var(--texto-claro); }
+
+/* Portada */
+.portada {
+  position: relative; overflow: hidden;
+  min-height: 760px;
+  padding: 150px max(24px, calc((100% - var(--ancho)) / 2 + 24px)) 0;
+  display: grid; grid-template-columns: 1.05fr 1fr; align-items: center; gap: 24px;
+  color: var(--texto-claro);
+  background:
+    radial-gradient(60% 55% at 72% 62%, rgba(217,119,87,.55), transparent 70%),
+    radial-gradient(40% 30% at 70% 70%, rgba(242,162,127,.35), transparent 70%),
+    linear-gradient(180deg, var(--noche) 0%, var(--noche-2) 62%, #8C4A31 88%, var(--hueso) 100%);
+}
+/* retícula fina, como la referencia */
+.portada::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background-image:
+    linear-gradient(rgba(246,239,233,.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(246,239,233,.05) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(70% 60% at 70% 55%, #000 30%, transparent 80%);
+}
+.portada-texto { position: relative; z-index: 2; padding-bottom: 120px; }
+h1 {
+  margin: 0 0 22px;
+  font-weight: 300;
+  font-size: clamp(2.6rem, 5.6vw, 4.6rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+h1 span { display: block; }
+h1 .tenue { color: var(--texto-tenue); }
+.bajada { max-width: 34em; color: var(--texto-tenue); font-size: 1.05rem; margin: 0 0 32px; }
+.acciones { display: flex; flex-wrap: wrap; gap: 14px; }
+.boton {
+  display: inline-block; padding: 14px 24px; border-radius: 10px;
+  font-weight: 600; text-decoration: none; font-size: 0.98rem;
+}
+.boton-lleno { background: var(--naranja); color: #1A0F0A; }
+.boton-lleno:hover { background: var(--brasa); }
+.boton-borde { border: 1px solid rgba(246,239,233,.35); color: var(--texto-claro); }
+.boton-borde:hover { border-color: var(--texto-claro); }
+
+/* Escena: el bot sobre una plataforma isométrica encendida */
+.escena { position: relative; height: 560px; z-index: 1; }
+.plataforma {
+  position: absolute; left: 50%; bottom: 70px; width: 360px; height: 360px;
+  transform: translateX(-50%) rotateX(60deg) rotateZ(45deg);
+  transform-style: preserve-3d;
+}
+.plataforma-cara {
+  position: absolute; inset: 0; border-radius: 22px;
+  background: linear-gradient(135deg, #F7B394, var(--naranja) 55%, #9B4A2E);
+  box-shadow:
+    0 0 0 1px rgba(255,230,215,.6) inset,
+    0 0 80px 20px rgba(217,119,87,.55),
+    18px 18px 0 0 #7A3822;
+}
+.plataforma::after {
+  content: ""; position: absolute; inset: -60px; border-radius: 30px;
+  border: 1px solid rgba(246,239,233,.25);
+}
+.bot {
+  position: absolute; left: 50%; bottom: 190px; width: 250px;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 30px 30px rgba(0,0,0,.45));
+  animation: subir 1.1s cubic-bezier(.2,.8,.2,1) both;
+}
+.flotante { position: absolute; margin: 0; width: 92px; text-align: center; }
+.flotante img { width: 92px; filter: drop-shadow(0 14px 18px rgba(0,0,0,.4)); }
+.flotante figcaption {
+  margin-top: 8px; font-size: 0.72rem; color: var(--texto-claro);
+  border: 1px solid rgba(246,239,233,.35); border-radius: 6px; padding: 2px 8px;
+  display: inline-block; background: rgba(22,15,12,.5);
+}
+.f1 { left: 4%; top: 18%; }
+.f2 { right: 2%; top: 8%; }
+.f3 { right: 0; bottom: 34%; }
+
+.herramientas {
+  grid-column: 1 / -1; position: relative; z-index: 2;
+  margin: 0; padding: 0 0 40px; font-size: 0.9rem; color: #3B2A22;
+}
+
+@keyframes subir {
+  from { opacity: 0; transform: translate(-50%, 40px); }
+  to   { opacity: 1; transform: translate(-50%, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bot { animation: none; }
+  html { scroll-behavior: auto; }
+}
+
+/* Secciones claras */
+.claro { max-width: var(--ancho); margin: 0 auto; padding: 40px 24px 20px; }
+.bloque { padding: 56px 0; }
+.bloque + .bloque { border-top: 1px solid #DCD2C8; }
+h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; margin: 0 0 10px; }
+.intro { color: var(--tinta-suave); max-width: 40em; margin: 0 0 36px; }
+
+.piezas {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px;
+  counter-reset: pieza;
+}
+.piezas li { counter-increment: pieza; }
+.piezas a {
+  position: relative; display: block; height: 100%;
+  padding: 22px 20px 20px; border-radius: 18px;
+  background: #F8F4EF; border: 1px solid #E2D8CE;
+  text-decoration: none;
+}
+.piezas a::before {
+  content: counter(pieza);
+  position: absolute; top: 16px; right: 18px;
+  width: 30px; height: 30px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--naranja); color: #1A0F0A; font-weight: 700; font-size: 0.85rem;
+}
+.piezas a:hover { border-color: var(--naranja); }
+.piezas img { width: 76px; height: 76px; object-fit: contain; margin-bottom: 14px; }
+.piezas h3 { margin: 0 0 4px; font-size: 1.08rem; font-weight: 600; }
+.piezas p { margin: 0; font-size: 0.9rem; color: var(--tinta-suave); line-height: 1.5; }
+
+.videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.video { display: grid; grid-template-columns: 150px 1fr; gap: 18px; align-items: start;
+  background: #F8F4EF; border: 1px solid #E2D8CE; border-radius: 18px; padding: 14px; grid-column: span 2; }
+.video img { width: 150px; height: auto; border-radius: 12px; aspect-ratio: 9 / 16; object-fit: cover; }
+.video h3 { margin: 6px 0 6px; font-size: 1.15rem; }
+.video p { margin: 0 0 6px; color: var(--tinta-suave); font-size: 0.95rem; }
+.video .detalle { font-size: 0.85rem; }
+.pronto { display: inline-block; margin-top: 8px; font-size: 0.8rem; font-weight: 600;
+  color: #8C3F24; background: #F6DCCF; border-radius: 999px; padding: 4px 12px; }
+
+.vacio { color: var(--tinta-suave); border: 1px dashed #CDBFB2; border-radius: 14px; padding: 22px; margin: 0; }
+
+/* Comunidad: vuelve a la noche */
+.comunidad {
+  display: flex; align-items: center; gap: 32px;
+  max-width: var(--ancho); margin: 20px auto 0; padding: 40px 48px;
+  border-radius: 28px 28px 0 0;
+  background: radial-gradient(70% 120% at 15% 100%, rgba(217,119,87,.45), transparent 70%), var(--noche);
+  color: var(--texto-claro);
+}
+.comunidad img { width: 140px; }
+.comunidad p { color: var(--texto-tenue); max-width: 36em; margin: 0; }
+
+.pie { background: var(--noche); color: var(--texto-tenue); font-size: 0.82rem; padding: 26px 24px 40px; text-align: center; }
+.pie p { margin: 6px 0; }
+.pie a { margin: 0 8px; }
+.pie span { margin-left: 8px; }
+
+/* Tableta y móvil */
+@media (max-width: 960px) {
+  .portada { grid-template-columns: 1fr; padding-top: 130px; min-height: 0; }
+  .portada-texto { padding-bottom: 0; }
+  .escena { height: 470px; }
+  .piezas { grid-template-columns: repeat(2, 1fr); }
+  .videos { grid-template-columns: 1fr; }
+  .video { grid-column: auto; }
+}
+@media (max-width: 640px) {
+  .barra nav { display: none; }
+  .escena { height: 400px; transform: scale(.82); transform-origin: top center; }
+  .comunidad { flex-direction: column; text-align: center; padding: 32px 24px; border-radius: 22px 22px 0 0; }
+  .piezas { gap: 12px; }
+  .piezas a { padding: 16px 14px; }
+  .piezas img { width: 60px; height: 60px; }
+}
