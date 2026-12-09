@@ -173,6 +173,19 @@ h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: 
 .pronto { display: inline-block; margin-top: 8px; font-size: 0.8rem; font-weight: 600;
   color: #8C3F24; background: #F6DCCF; border-radius: 999px; padding: 4px 12px; }
 
+.actualizado { margin: -24px 0 28px; font-size: 0.85rem; color: var(--tinta-suave); }
+.novedades { display: grid; grid-template-columns: 1fr 1.4fr; gap: 28px; align-items: start; }
+.columna-titulo { margin: 0 0 14px; font-size: 1.05rem; font-weight: 600; }
+.lista-nov { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.nov { background: #F8F4EF; border: 1px solid #E2D8CE; border-radius: 16px; padding: 18px 20px; }
+.nov.proxima { border-left: 4px solid var(--naranja); }
+.nov-fecha { margin: 0 0 6px; font-size: 0.82rem; font-weight: 600; color: #8C3F24; }
+.nov-fecha span { font-weight: 400; color: var(--tinta-suave); margin-left: 8px; }
+.nov h4 { margin: 0 0 6px; font-size: 1.02rem; font-weight: 600; line-height: 1.35; }
+.nov p:not(.nov-fecha) { margin: 0 0 10px; font-size: 0.92rem; color: var(--tinta-suave); line-height: 1.55; }
+.nov a { font-size: 0.85rem; font-weight: 600; color: #8C3F24; }
+@media (max-width: 960px) { .novedades { grid-template-columns: 1fr; } }
+
 .vacio { color: var(--tinta-suave); border: 1px dashed #CDBFB2; border-radius: 14px; padding: 22px; margin: 0; }
 
 /* Comunidad: vuelve a la noche */
