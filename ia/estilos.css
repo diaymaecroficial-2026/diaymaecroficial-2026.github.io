@@ -171,7 +171,6 @@ h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: 
 .video img { width: 150px; height: auto; border-radius: 12px; aspect-ratio: 9 / 16; object-fit: cover; }
 .video h3 { margin: 6px 0 6px; font-size: 1.15rem; }
 .video p { margin: 0 0 6px; color: var(--tinta-suave); font-size: 0.95rem; }
-.video .detalle { font-size: 0.85rem; }
 .pronto { display: inline-block; margin-top: 8px; font-size: 0.8rem; font-weight: 600;
   color: #8C3F24; background: #F6DCCF; border-radius: 999px; padding: 4px 12px; }
 
@@ -182,7 +181,8 @@ h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: 
   background: radial-gradient(80% 140% at 0% 100%, rgba(217,119,87,.45), transparent 70%), var(--noche);
   color: var(--texto-claro);
 }
-.destacada { grid-template-columns: 190px 1fr; }
+.destacada { grid-template-columns: 170px 1fr; }
+.destacada-bot { width: 150px; height: auto; filter: drop-shadow(0 16px 20px rgba(0,0,0,.45)); }
 .vistas-grande { text-align: left; border-right: 1px solid rgba(246,239,233,.18); padding-right: 24px; }
 .vistas-grande strong { display: block; font-size: clamp(2.6rem, 5vw, 3.6rem); font-weight: 300; letter-spacing: -0.04em; line-height: 1; color: var(--brasa); }
 .vistas-grande span { display: block; margin-top: 6px; font-size: 0.85rem; color: var(--texto-tenue); }
