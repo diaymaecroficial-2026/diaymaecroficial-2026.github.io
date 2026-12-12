@@ -244,3 +244,5 @@ h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: 
   .piezas a { padding: 16px 14px; }
   .piezas img { width: 60px; height: 60px; }
 }
+.carrusel { max-width: 68ch; line-height: 1.6; }
+.carrusel .ver-video { margin-left: 6px; }
