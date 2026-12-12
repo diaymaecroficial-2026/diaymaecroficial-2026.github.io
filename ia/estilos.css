@@ -173,6 +173,9 @@ h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); font-weight: 600; letter-spacing: 
 .video p { margin: 0 0 6px; color: var(--tinta-suave); font-size: 0.95rem; }
 .pronto { display: inline-block; margin-top: 8px; font-size: 0.8rem; font-weight: 600;
   color: #8C3F24; background: #F6DCCF; border-radius: 999px; padding: 4px 12px; }
+.ver-video { display: inline-block; margin-top: 8px; font-size: 0.8rem; font-weight: 600;
+  color: #fff; background: #C4572F; border-radius: 999px; padding: 4px 12px; text-decoration: none; }
+.ver-video:hover, .ver-video:focus-visible { background: #8C3F24; }
 
 .actualizado { margin: -24px 0 28px; font-size: 0.85rem; color: var(--tinta-suave); }
 .destacada {
