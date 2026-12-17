@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skills de Claude: enlaces y pasos para instalarlas · Diay Mae CR IA</title>
+  <meta name="description" content="Las 23 skills de Claude que mostramos en el canal, por tema: qué hace cada una, qué pide, el enlace y los pasos para instalarla.">
+  <meta property="og:title" content="Skills de Claude: enlaces y pasos">
+  <meta property="og:description" content="23 skills por tema, con su enlace y los pasos para instalarlas.">
+  <meta property="og:image" content="https://diaymaecroficial-2026.github.io/ia/img/logo-ia.webp">
+  <link rel="icon" href="../img/logo-ia.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css?v=5">
+</head>
+<body>
+
+  <header class="barra">
+    <a class="marca" href="../">
+      <img src="../img/logo-ia.webp" alt="" width="40" height="40">
+      <span>Diay Mae CR IA</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="../guias/">Guías</a>
+      <a href="../skills/" aria-current="page">Skills</a>
+      <a href="../videos/">Videos</a>
+      <a href="../novedades/">Novedades</a>
+      <a href="../comunidad/">Comunidad</a>
+    </nav>
+  </header>
+
+  <section class="cabecera">
+    <h1>Skills de Claude, con su enlace y sus pasos</h1>
+    <p class="bajada">Una skill es una carpeta con instrucciones que le enseña a Claude a hacer bien una tarea. Aquí tiene 23, por tema. Las imágenes son resultados de pruebas nuestras.</p>
+    <ul class="indice" aria-label="Temas"><li><a href="#imagenes">Imágenes</a></li><li><a href="#videos">Videos</a></li><li><a href="#apps-web">Apps web</a></li><li><a href="#programacion">Programación</a></li><li><a href="#investigacion">Investigación</a></li><li><a href="#datos">Análisis de datos</a></li></ul>
+  </section>
+
+  <main class="claro">
+
+    <section class="bloque antes">
+      <h2>Antes de instalar</h2>
+      <dl>
+        <div><dt>¿Gratis o de pago?</dt><dd>Claude Code necesita un plan de pago. Las que dicen «También en el plan gratis» se pueden usar en claude.ai.</dd></div>
+        <div><dt>¿Dónde se escribe cada comando?</dt><dd>Lo que empieza con <code>/</code> va dentro de Claude Code. Lo demás va en la terminal, la ventana de comandos de su computadora.</dd></div>
+        <div><dt>¿Es segura?</dt><dd>Lea una skill antes de instalarla: abra su archivo SKILL.md y revise qué le pide a Claude. Varias las hacen otras personas o empresas, no nosotros.</dd></div>
+      </dl>
+    </section>
+
+    <section id="imagenes" class="bloque grupo">
+      <h2>Imágenes</h2>
+      <p class="intro">Pósteres, arte y gráficos hechos con código.</p>
+      <div class="fichas">
+        <article class="ficha">
+          <img src="../img/skills/canvas-design.webp" alt="Resultado de una prueba nuestra con canvas-design" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>canvas-design</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan gratis">También en el plan gratis</span></p>
+            <p>Diseña pósteres listos para imprimir.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin marketplace add anthropics/skills</code><button type="button" aria-label="Copiar: /plugin marketplace add anthropics/skills">Copiar</button></div>
+            <div class="comando"><code>/plugin install example-skills@anthropic-agent-skills</code><button type="button" aria-label="Copiar: /plugin install example-skills@anthropic-agent-skills">Copiar</button></div>
+            <p class="nota">En claude.ai se sube el ZIP de su carpeta. <a href="#subir-zip">Vea cómo</a>. En Claude Code, estos comandos instalan un paquete con esta y otras skills.</p>
+            <a class="ver-video" href="https://github.com/anthropics/skills/tree/main/skills/canvas-design" target="_blank" rel="noopener">Ver canvas-design en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/algorithmic-art.webp" alt="Resultado de una prueba nuestra con algorithmic-art" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>algorithmic-art</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan gratis">También en el plan gratis</span></p>
+            <p>Dibuja arte con código; cada versión sale distinta.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin marketplace add anthropics/skills</code><button type="button" aria-label="Copiar: /plugin marketplace add anthropics/skills">Copiar</button></div>
+            <div class="comando"><code>/plugin install example-skills@anthropic-agent-skills</code><button type="button" aria-label="Copiar: /plugin install example-skills@anthropic-agent-skills">Copiar</button></div>
+            <p class="nota">Viene en el mismo paquete que canvas-design. En claude.ai se sube el ZIP de su carpeta. <a href="#subir-zip">Vea cómo</a>.</p>
+            <a class="ver-video" href="https://github.com/anthropics/skills/tree/main/skills/algorithmic-art" target="_blank" rel="noopener">Ver algorithmic-art en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/dataviz.webp" alt="Resultado de una prueba nuestra con dataviz" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>dataviz</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Convierte datos en gráficos claros.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/dataviz</code><button type="button" aria-label="Copiar: /dataviz">Copiar</button></div>
+            <p class="nota">Ya viene incluida en Claude Code: no se instala aparte. Actualice Claude Code y escríbala.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="videos" class="bloque grupo">
+      <h2>Videos</h2>
+      <p class="intro">Crear videos con código, o pedirle a Claude que vea uno.</p>
+      <div class="fichas">
+        <article class="ficha">
+          <img src="../img/skills/hyperframes.webp" alt="Resultado de una prueba nuestra con HyperFrames" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>HyperFrames</h3>
+            <p class="autor">Hecha por HeyGen <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Crea videos animados a partir de HTML.</p>
+            <p class="donde">En la terminal:</p>
+            <div class="comando"><code>npx skills add heygen-com/hyperframes</code><button type="button" aria-label="Copiar: npx skills add heygen-com/hyperframes">Copiar</button></div>
+            <p class="nota">Pide Node y FFmpeg. Si no quiere enviar la nota de uso, responda que no.</p>
+            <a class="ver-video" href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener">Ver HyperFrames en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/remotion.webp" alt="Resultado de una prueba nuestra con Remotion" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>Remotion</h3>
+            <p class="autor">Hecha por Remotion <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Programa videos con React.</p>
+            <p class="donde">En la terminal:</p>
+            <div class="comando"><code>npx skills add remotion-dev/skills</code><button type="button" aria-label="Copiar: npx skills add remotion-dev/skills">Copiar</button></div>
+            <p class="nota">Gratis para personas y empresas de hasta 3 empleados; las mayores pagan licencia.</p>
+            <a class="ver-video" href="https://github.com/remotion-dev/skills" target="_blank" rel="noopener">Ver Remotion en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/animation-studio.webp" alt="Resultado de una prueba nuestra con animation-studio" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>animation-studio</h3>
+            <p class="autor">Hecha por Afaq Rashid <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Dibuja cortos animados con código.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin marketplace add i-afaqrashid/claude-animation-studio</code><button type="button" aria-label="Copiar: /plugin marketplace add i-afaqrashid/claude-animation-studio">Copiar</button></div>
+            <div class="comando"><code>/plugin install animation-studio@claude-animation-studio</code><button type="button" aria-label="Copiar: /plugin install animation-studio@claude-animation-studio">Copiar</button></div>
+            <p class="nota">Pide Node, FFmpeg y Chrome. Declara macOS y Linux; en Windows necesitó tres ajustes en nuestra prueba.</p>
+            <a class="ver-video" href="https://github.com/i-afaqrashid/claude-animation-studio" target="_blank" rel="noopener">Ver animation-studio en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/watch.webp" alt="Resultado de una prueba nuestra con watch" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>watch</h3>
+            <p class="autor">Hecha por bradautomates <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Claude ve un video y responde sus preguntas.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin marketplace add bradautomates/claude-video</code><button type="button" aria-label="Copiar: /plugin marketplace add bradautomates/claude-video">Copiar</button></div>
+            <div class="comando"><code>/plugin install watch@claude-video</code><button type="button" aria-label="Copiar: /plugin install watch@claude-video">Copiar</button></div>
+            <p class="nota">Pide Python, yt-dlp y FFmpeg. Sin subtítulos, transcribir necesita una clave aparte (Groq u OpenAI) o un programa local. Video de la imagen: NASA.</p>
+            <a class="ver-video" href="https://github.com/bradautomates/claude-video" target="_blank" rel="noopener">Ver watch en GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="apps-web" class="bloque grupo">
+      <h2>Apps web</h2>
+      <p class="intro">Pantallas con mejor diseño y apps más rápidas.</p>
+      <div class="fichas">
+        <article class="ficha">
+          <img src="../img/skills/frontend-design.webp" alt="Resultado de una prueba nuestra con frontend-design" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>frontend-design</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan gratis">También en el plan gratis</span></p>
+            <p>Diseña interfaces con identidad propia.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin marketplace add anthropics/skills</code><button type="button" aria-label="Copiar: /plugin marketplace add anthropics/skills">Copiar</button></div>
+            <div class="comando"><code>/plugin install example-skills@anthropic-agent-skills</code><button type="button" aria-label="Copiar: /plugin install example-skills@anthropic-agent-skills">Copiar</button></div>
+            <p class="nota">En claude.ai se sube el ZIP de su carpeta. <a href="#subir-zip">Vea cómo</a>. En Claude Code viene en el paquete de estos comandos.</p>
+            <a class="ver-video" href="https://github.com/anthropics/skills/tree/main/skills/frontend-design" target="_blank" rel="noopener">Ver frontend-design en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/react-best-practices.webp" alt="Resultado de una prueba nuestra con react-best-practices" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>react-best-practices</h3>
+            <p class="autor">Hecha por Vercel <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Apps React rápidas con muchos datos.</p>
+            <p class="donde">En la terminal:</p>
+            <div class="comando"><code>npx skills add vercel-labs/agent-skills</code><button type="button" aria-label="Copiar: npx skills add vercel-labs/agent-skills">Copiar</button></div>
+            <a class="ver-video" href="https://github.com/vercel-labs/agent-skills" target="_blank" rel="noopener">Ver react-best-practices en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/impeccable.webp" alt="Resultado de una prueba nuestra con impeccable" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>impeccable</h3>
+            <p class="autor">Hecha por Paul Bakaus <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Pule pantallas con ojo de diseñador.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin marketplace add pbakaus/impeccable</code><button type="button" aria-label="Copiar: /plugin marketplace add pbakaus/impeccable">Copiar</button></div>
+            <p class="nota">Después abra /plugin e instale Impeccable. Descarga un programa aparte; nuestra prueba se hizo sin ese programa.</p>
+            <a class="ver-video" href="https://github.com/pbakaus/impeccable" target="_blank" rel="noopener">Ver impeccable en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/ui-ux-pro-max.webp" alt="Resultado de una prueba nuestra con ui-ux-pro-max" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>ui-ux-pro-max</h3>
+            <p class="autor">Hecha por nextlevelbuilder <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Elige estilo, color y tipografía.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill</code><button type="button" aria-label="Copiar: /plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill">Copiar</button></div>
+            <div class="comando"><code>/plugin install ui-ux-pro-max@ui-ux-pro-max-skill</code><button type="button" aria-label="Copiar: /plugin install ui-ux-pro-max@ui-ux-pro-max-skill">Copiar</button></div>
+            <p class="nota">Necesita Python.</p>
+            <a class="ver-video" href="https://github.com/nextlevelbuilder/ui-ux-pro-max-skill" target="_blank" rel="noopener">Ver ui-ux-pro-max en GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="programacion" class="bloque grupo">
+      <h2>Programación</h2>
+      <p class="intro">Probar, revisar y entender el código.</p>
+      <div class="fichas">
+        <article class="ficha">
+          <img src="../img/skills/superpowers.webp" alt="Resultado de una prueba nuestra con superpowers" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>superpowers</h3>
+            <p class="autor">Hecha por Jesse Vincent <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Escribe la prueba antes que el código.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin install superpowers@claude-plugins-official</code><button type="button" aria-label="Copiar: /plugin install superpowers@claude-plugins-official">Copiar</button></div>
+            <p class="nota">Su ayuda visual opcional carga un logo del sitio del autor; se puede apagar.</p>
+            <a class="ver-video" href="https://github.com/obra/superpowers" target="_blank" rel="noopener">Ver superpowers en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/code-review.webp" alt="Resultado de una prueba nuestra con code-review" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>code-review</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Revisa su código y señala los errores.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/code-review</code><button type="button" aria-label="Copiar: /code-review">Copiar</button></div>
+            <p class="nota">Ya viene en Claude Code: no se instala. Abra su proyecto y escríbala.</p>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/security-audit.webp" alt="Resultado de una prueba nuestra con security-audit" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>security-audit</h3>
+            <p class="autor">Hecha por Cloudflare <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Revisa si un cambio abre una puerta a extraños.</p>
+            <p class="donde">En la terminal:</p>
+            <div class="comando"><code>git clone https://github.com/cloudflare/security-audit-skill.git</code><button type="button" aria-label="Copiar: git clone https://github.com/cloudflare/security-audit-skill.git">Copiar</button></div>
+            <p class="nota">Copie la carpeta skills/security-audit completa en ~/.claude/skills/, como indica su README, que no trae pasos para Windows. Pide Node 18 o superior y git. Pida la revisión de un solo cambio: la auditoría completa puede usar más de 100 agentes y tardar horas. Ninguna revisión encuentra todo.</p>
+            <a class="ver-video" href="https://github.com/cloudflare/security-audit-skill" target="_blank" rel="noopener">Ver security-audit en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/archify.webp" alt="Resultado de una prueba nuestra con archify" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>archify</h3>
+            <p class="autor">Hecha por tt-a1i <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Convierte su código en un mapa.</p>
+            <p class="nota">Los pasos para Claude Code están en su repositorio. Pide Node. Consulta por internet si hay actualizaciones; para apagarlo, defina ARCHIFY_UPDATE_CHECK_DISABLED=1 antes de abrir Claude Code.</p>
+            <a class="ver-video" href="https://github.com/tt-a1i/archify" target="_blank" rel="noopener">Ver archify en GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="investigacion" class="bloque grupo">
+      <h2>Investigación</h2>
+      <p class="intro">Buscar en varias fuentes, leer documentos y resumir videos.</p>
+      <div class="fichas">
+        <article class="ficha">
+          <img src="../img/skills/deep-research.webp" alt="Resultado de una prueba nuestra con deep-research" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>deep-research</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Investiga varias fuentes y arma el informe.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/deep-research</code><button type="button" aria-label="Copiar: /deep-research">Copiar</button></div>
+            <p class="nota">Claude Code ya trae este comando, parecido a la skill que usamos. En el plan Pro, actívelo antes: escriba /config y encienda Dynamic workflows. Usa varios agentes y gasta más uso del plan: empiece con una pregunta corta.</p>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/pdf.webp" alt="Resultado de una prueba nuestra con pdf" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>pdf</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan gratis">También en el plan gratis</span></p>
+            <p>Saca los datos de un PDF viejo.</p>
+            <p class="nota">Ya viene en el chat: no se instala. Active «Crear y editar archivos» en la configuración, adjunte su PDF y pídale: «Saque los datos de esta tabla». Compare las cifras con el original.</p>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/watch-video.webp" alt="Resultado de una prueba nuestra con watch-video" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>watch-video</h3>
+            <p class="autor">Hecha por Marcin Sufa <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Resume un video y le dice en qué minuto está.</p>
+            <p class="nota">Los pasos están en su repositorio. Pide Python 3.10 o superior y FFmpeg; para videos con enlace, también yt-dlp. En nuestra prueba leyó los subtítulos en inglés; con videos en español falló.</p>
+            <a class="ver-video" href="https://github.com/MarcinSufa/claude-watch-video" target="_blank" rel="noopener">Ver watch-video en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/playground.webp" alt="Resultado de una prueba nuestra con playground" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>playground</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Convierte un tema en un mapa para explorar.</p>
+            <p class="donde">Dentro de Claude Code:</p>
+            <div class="comando"><code>/plugin install playground</code><button type="button" aria-label="Copiar: /plugin install playground">Copiar</button></div>
+            <p class="nota">Revise lo que agrega y confirme. Luego pídale: «Haga un mapa para explorar este tema».</p>
+            <a class="ver-video" href="https://github.com/anthropics/claude-plugins-official/tree/main/plugins/playground" target="_blank" rel="noopener">Ver playground en GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="datos" class="bloque grupo">
+      <h2>Análisis de datos</h2>
+      <p class="intro">Ordenar una hoja, encontrar errores y verla en un tablero.</p>
+      <div class="fichas">
+        <article class="ficha">
+          <img src="../img/skills/explore-data.webp" alt="Resultado de una prueba nuestra con explore-data" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>explore-data</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Revisa su hoja y le dice qué anda mal.</p>
+            <p class="donde">En la terminal:</p>
+            <div class="comando"><code>claude plugin marketplace add anthropics/knowledge-work-plugins</code><button type="button" aria-label="Copiar: claude plugin marketplace add anthropics/knowledge-work-plugins">Copiar</button></div>
+            <div class="comando"><code>claude plugin install data@knowledge-work-plugins</code><button type="button" aria-label="Copiar: claude plugin install data@knowledge-work-plugins">Copiar</button></div>
+            <p class="nota">Viene en el plugin data, junto con statistical-analysis y build-dashboard. Los plugins están en todos los planes; nosotros la probamos en Claude Code.</p>
+            <a class="ver-video" href="https://github.com/anthropics/knowledge-work-plugins/tree/main/data" target="_blank" rel="noopener">Ver explore-data en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/xlsx.webp" alt="Resultado de una prueba nuestra con xlsx" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>xlsx</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan gratis">También en el plan gratis</span></p>
+            <p>Ordena su Excel y deja las fórmulas listas.</p>
+            <p class="nota">Ya viene en Claude: no se instala. Active «Crear y editar archivos» en la configuración, adjunte su Excel y pídale que lo ordene con fórmulas.</p>
+            <a class="ver-video" href="https://github.com/anthropics/skills/tree/main/skills/xlsx" target="_blank" rel="noopener">Ver xlsx en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/statistical-analysis.webp" alt="Resultado de una prueba nuestra con statistical-analysis" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>statistical-analysis</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Encuentra el mes que se sale de lo normal.</p>
+            <p class="donde">En la terminal:</p>
+            <div class="comando"><code>claude plugin marketplace add anthropics/knowledge-work-plugins</code><button type="button" aria-label="Copiar: claude plugin marketplace add anthropics/knowledge-work-plugins">Copiar</button></div>
+            <div class="comando"><code>claude plugin install data@knowledge-work-plugins</code><button type="button" aria-label="Copiar: claude plugin install data@knowledge-work-plugins">Copiar</button></div>
+            <p class="nota">Viene en el mismo plugin data: se instala una sola vez. Señala el mes; no explica el porqué.</p>
+            <a class="ver-video" href="https://github.com/anthropics/knowledge-work-plugins/tree/main/data" target="_blank" rel="noopener">Ver statistical-analysis en GitHub</a>
+          </div>
+        </article>
+        <article class="ficha">
+          <img src="../img/skills/build-dashboard.webp" alt="Resultado de una prueba nuestra con build-dashboard" width="720" height="520" loading="lazy">
+          <div class="ficha-datos">
+            <h3>build-dashboard</h3>
+            <p class="autor">Hecha por Anthropic <span class="plan pago">Claude Code · de pago</span></p>
+            <p>Convierte sus datos en un tablero con gráficos y filtros.</p>
+            <p class="donde">En la terminal:</p>
+            <div class="comando"><code>claude plugin marketplace add anthropics/knowledge-work-plugins</code><button type="button" aria-label="Copiar: claude plugin marketplace add anthropics/knowledge-work-plugins">Copiar</button></div>
+            <div class="comando"><code>claude plugin install data@knowledge-work-plugins</code><button type="button" aria-label="Copiar: claude plugin install data@knowledge-work-plugins">Copiar</button></div>
+            <p class="nota">Viene en el mismo plugin data: se instala una sola vez. Piénselo antes de subir una hoja con datos personales.</p>
+            <a class="ver-video" href="https://github.com/anthropics/knowledge-work-plugins/tree/main/data" target="_blank" rel="noopener">Ver build-dashboard en GitHub</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="subir-zip" class="bloque">
+      <h2>Cómo subir una skill a claude.ai</h2>
+      <p class="intro">Sirve para las skills de Anthropic que se bajan de GitHub, también en el plan gratis.</p>
+      <ol class="pasos">
+        <li>En Configuración, abra Capacidades y active «Crear y editar archivos».</li>
+        <li>Abra <a href="https://github.com/anthropics/skills" target="_blank" rel="noopener">github.com/anthropics/skills</a>, elija Code y luego Download ZIP. Descomprímalo.</li>
+        <li>Dentro de la carpeta «skills», comprima solo la que quiere, por ejemplo canvas-design.</li>
+        <li>Suba ese ZIP en Complementos, Agregar, Cargar complemento. Si todavía ve Personalizar: Habilidades, +, Crear habilidad, Cargar una habilidad.</li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Claude es una marca de Anthropic. Cada skill es de su autor. Diay Mae CR IA es un canal independiente, sin relación con Anthropic ni con los autores.</p>
+    <p><a href="../../privacidad.html">Privacidad</a> <a href="../../terminos.html">Términos</a> <span>© 2026 Diay Mae CR, Costa Rica</span></p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.comando button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var codigo = b.previousElementSibling;
+        function listo(t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copiar'; }, 1800); }
+        function marcar() {
+          var r = document.createRange(); r.selectNodeContents(codigo);
+          var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+          listo(ok ? 'Copiado' : 'Seleccionado');
+        }
+        if (navigator.clipboard) navigator.clipboard.writeText(codigo.textContent).then(function () { listo('Copiado'); }, marcar);
+        else marcar();
+      });
+    });
+  </script>
+</body>
+</html>
