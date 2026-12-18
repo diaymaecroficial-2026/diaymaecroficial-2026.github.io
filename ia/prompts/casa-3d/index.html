@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De un plano a una casa en 3D · Diay Mae CR IA</title>
+  <meta name="description" content="El texto para pegar en Claude y pasar el plano de su casa a una casa en 3D que puede recorrer.">
+  <meta property="og:title" content="De un plano a una casa en 3D con Claude">
+  <meta property="og:description" content="El texto para pegar en Claude y pasar el plano de su casa a una casa en 3D que puede recorrer.">
+  <meta property="og:image" content="https://diaymaecroficial-2026.github.io/ia/img/logo-ia.webp">
+  <link rel="icon" href="../../img/logo-ia.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../estilos.css?v=5">
+  <style>
+    .comando.largo { align-items: flex-start; }
+    .comando.largo code { white-space: pre-wrap; padding: 6px 0; }
+  </style>
+</head>
+<body>
+
+  <header class="barra">
+    <a class="marca" href="../../">
+      <img src="../../img/logo-ia.webp" alt="" width="40" height="40">
+      <span>Diay Mae CR IA</span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="../../guias/">Guías</a>
+      <a href="../../skills/">Skills</a>
+      <a href="../../videos/">Videos</a>
+      <a href="../../novedades/">Novedades</a>
+      <a href="../../comunidad/">Comunidad</a>
+    </nav>
+  </header>
+
+  <section class="cabecera">
+    <h1>De un plano a una casa en 3D</h1>
+    <p class="bajada">El texto para pegar en Claude y convertir el plano de su casa en una casa en 3D que puede girar y recorrer por dentro.</p>
+  </section>
+
+  <main class="claro">
+
+    <section class="bloque">
+      <h2>1. Pida la casa en 3D</h2>
+      <ol class="pasos">
+        <li>Tome una foto clara del plano, con las medidas a la vista.</li>
+        <li>Adjúntela en un chat de Claude.</li>
+        <li>Copie este texto, cambie lo que está entre corchetes y envíelo.</li>
+      </ol>
+      <div class="comando largo"><code>Le adjunto la foto del plano de mi casa. Mide [ANCHO] metros de frente por [FONDO] metros de fondo y tiene [CUARTOS: por ejemplo, 2 dormitorios, baño, sala y cocina]. Constrúyame esta casa en 3D en un solo archivo HTML para abrirla en el navegador. Respete los cuartos, las puertas, las ventanas y las medidas del plano. Si alguna medida no se lee, pregúnteme antes de empezar. Póngale muebles, piso de madera, luz de día con sombras y un jardín sencillo. Quiero poder girarla con el dedo o el mouse, acercarme, quitarle el techo y entrar a caminar por dentro.</code><button type="button" aria-label="Copiar el texto para pedir la casa en 3D">Copiar</button></div>
+    </section>
+
+    <section class="bloque">
+      <h2>2. Corrija con palabras normales</h2>
+      <p>Diga lo que ve mal, una cosa a la vez. Por ejemplo:</p>
+      <ul class="pasos">
+        <li>No veo cortinas en las ventanas. Agréguelas.</li>
+        <li>Cuando le quito el techo, el piso se ve blanco quemado. Corríjalo.</li>
+        <li>La puerta de la entrada parece un hueco. Que se vea como puerta.</li>
+        <li>En el celular, los árboles tapan la casa. Muévalos.</li>
+        <li>Arréglelo sin cambiar los cuartos ni las medidas.</li>
+      </ul>
+    </section>
+
+    <section class="bloque">
+      <h2>3. Opcional: verla como una foto real</h2>
+      <p>Este paso se hace en Claude Code, con una skill que se conecta a un generador de imágenes. Necesita la clave de ese generador, que se paga aparte. Adjunte una captura de la casa en 3D y pegue esto:</p>
+      <div class="comando largo"><code>Le adjunto la captura de mi casa en 3D. Conviértala en una foto realista con luz de día. Mantenga la misma cámara, los muebles, los colores, las ventanas y las proporciones. No agregue, quite ni mueva nada.</code><button type="button" aria-label="Copiar el texto para la foto realista">Copiar</button></div>
+      <p>Revise el resultado: la imagen puede cambiar algún detalle. Es para imaginar la casa, no es un plano de construcción.</p>
+      <p><a class="ver-video" href="https://youtu.be/fqzrv1hK0co" target="_blank" rel="noopener">Ver el video en YouTube</a></p>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>Claude es una marca de Anthropic. Diay Mae CR IA es un canal independiente, sin relación con Anthropic.</p>
+    <p><a href="../../../privacidad.html">Privacidad</a> <a href="../../../terminos.html">Términos</a> <span>© 2026 Diay Mae CR, Costa Rica</span></p>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.comando button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var codigo = b.previousElementSibling;
+        function listo(t) { b.textContent = t; setTimeout(function () { b.textContent = 'Copiar'; }, 1800); }
+        function marcar() {
+          var r = document.createRange(); r.selectNodeContents(codigo);
+          var s = getSelection(); s.removeAllRanges(); s.addRange(r);
+          var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+          listo(ok ? 'Copiado' : 'Seleccionado');
+        }
+        if (navigator.clipboard) navigator.clipboard.writeText(codigo.textContent).then(function () { listo('Copiado'); }, marcar);
+        else marcar();
+      });
+    });
+  </script>
+</body>
+</html>
