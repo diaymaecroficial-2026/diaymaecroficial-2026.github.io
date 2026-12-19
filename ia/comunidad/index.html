@@ -3,34 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0807">
   <title>Comunidad · Diay Mae CR IA</title>
   <meta name="description" content="Dónde preguntar y proponer temas a Diay Mae CR IA.">
   <meta property="og:title" content="Comunidad">
   <meta property="og:description" content="Dónde preguntar y proponer temas a Diay Mae CR IA.">
   <meta property="og:image" content="https://diaymaecroficial-2026.github.io/ia/img/logo-ia.webp">
   <link rel="icon" href="../img/logo-ia.webp">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../estilos.css?v=5">
+  <link rel="preload" href="../../fuentes/big-shoulders-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="../../fuentes/sora-variable.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../estilos.css?v=6">
+  <script src="../../js/sitio.js"></script>
 </head>
 <body>
 
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
   <header class="barra">
-    <a class="marca" href="../">
-      <img src="../img/logo-ia.webp" alt="" width="40" height="40">
-      <span>Diay Mae CR IA</span>
-    </a>
-    <nav aria-label="Principal">
-      <a href="../guias/">Guías</a>
-      <a href="../skills/">Skills</a>
-      <a href="../videos/">Videos</a>
-      <a href="../novedades/">Novedades</a>
-      <a href="../comunidad/" aria-current="page">Comunidad</a>
-    </nav>
+    <div class="barra-dentro">
+      <a class="marca" href="../../index.html"><img src="../../logo.webp" alt="" width="40" height="40">Diay Mae CR</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="rayas" aria-hidden="true"></span>Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="../../index.html">Inicio</a>
+        <a href="../../ia/skills/">Skills</a>
+        <a href="../../ia/videos/">Videos</a>
+        <a href="../../ia/novedades/">Novedades</a>
+        <a href="../../ia/guias/">Guías</a>
+        <a href="../../ia/comunidad/" aria-current="page">Comunidad</a>
+        <a href="../../desarrollos/">Desarrollos</a>
+      </nav>
+    </div>
   </header>
 
-  <section class="cabecera">
+  <section class="cabecera" id="contenido">
     <h1>Comunidad</h1>
     <p class="bajada">Muy pronto, un espacio para preguntar, compartir lo que va aprendiendo y proponer temas para los próximos videos.</p>
   </section>
@@ -51,8 +57,22 @@
   </main>
 
   <footer class="pie">
-    <p>Claude es una marca de Anthropic. Diay Mae CR IA es un canal independiente, sin relación con Anthropic, OpenAI ni Google.</p>
-    <p><a href="../../privacidad.html">Privacidad</a> <a href="../../terminos.html">Términos</a> <span>© 2026 Diay Mae CR, Costa Rica</span></p>
+    <div class="envoltura">
+      <p class="gigante" aria-hidden="true">Diay Mae CR</p>
+      <p class="aviso">Claude es una marca de Anthropic. Diay Mae CR IA es un canal independiente, sin relación con Anthropic, OpenAI ni Google.</p>
+      <p>© 2026 Diay Mae CR, Costa Rica</p>
+      <nav aria-label="Pie de página">
+        <a href="../../ia/">Canal IA</a>
+        <a href="../../ia/skills/">Skills</a>
+        <a href="../../ia/videos/">Videos</a>
+        <a href="../../ia/novedades/">Novedades</a>
+        <a href="../../ia/guias/">Guías</a>
+        <a href="../../ia/comunidad/">Comunidad</a>
+        <a href="../../desarrollos/">Desarrollos</a>
+        <a href="../../privacidad.html">Privacidad</a>
+        <a href="../../terminos.html">Términos</a>
+      </nav>
+    </div>
   </footer>
 
 </body>

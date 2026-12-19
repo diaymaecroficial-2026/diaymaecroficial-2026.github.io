@@ -1,0 +1,273 @@
+/* Diay Mae CR · base común de TODAS las páginas (raíz, desarrollos, legales e ia/), 2026-12-19
+   Oscuro y neón. Noche cálida (misma familia que ia/) + un solo acento: naranja neón "brasa".
+   Títulos: Big Shoulders Bold (OFL). Texto: Sora (OFL, la misma de ia/). */
+
+@font-face {
+  font-family: "Big Shoulders";
+  src: url("../fuentes/big-shoulders-bold.woff") format("woff");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Sora";
+  src: url("../fuentes/sora-variable.woff") format("woff");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --noche: #0b0807;
+  --noche-2: #140e0b;
+  --panel: #1a120e;
+  --linea: rgba(244, 236, 228, 0.12);
+  --linea-fuerte: rgba(244, 236, 228, 0.28);
+  --texto: #f4ece4;
+  --tenue: #b8a89d;
+  --neon: #ff6b2c;          /* acento único */
+  --neon-suave: rgba(255, 107, 44, 0.16);
+  --brasa: #7a1d0c;         /* sombra del humo, mismo tono */
+  --claude: #d97757;        /* naranja de ia/, solo en el humo para unir ambas secciones */
+  --titulo: "Big Shoulders", "Arial Narrow", "Roboto Condensed", Impact, sans-serif;
+  --cuerpo: "Sora", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --ancho: 1240px;
+  --margen: clamp(20px, 4vw, 48px);
+  --curva: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; color-scheme: dark; }
+body {
+  margin: 0;
+  background: var(--noche);
+  color: var(--texto);
+  font-family: var(--cuerpo);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+main, .pie { overflow-x: clip; } /* nada debe crear barra horizontal (la cinta inclinada, el humo) */
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--neon); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--neon); outline-offset: 3px; border-radius: 4px; }
+::selection { background: var(--neon); color: var(--noche); }
+
+.saltar {
+  position: absolute; left: 12px; top: -60px; z-index: 50;
+  padding: 10px 16px; border-radius: 8px;
+  background: var(--neon); color: var(--noche); font-weight: 600; text-decoration: none;
+}
+.saltar:focus { top: 12px; }
+
+.envoltura { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
+
+.etiqueta {
+  display: inline-flex; align-items: center; gap: 10px;
+  margin: 0 0 18px;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase;
+  color: var(--tenue);
+}
+.etiqueta::before {
+  content: ""; width: 8px; height: 8px; border-radius: 50%;
+  background: var(--neon); box-shadow: 0 0 12px 2px var(--neon);
+}
+
+/* ---------- Barra superior ---------- */
+.barra {
+  position: sticky; top: 0; z-index: 30;
+  border-bottom: 1px solid transparent;
+  background: rgba(11, 8, 7, 0.55);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  transition: border-color 200ms ease, background-color 200ms ease;
+}
+.barra.con-sombra { border-bottom-color: var(--linea); background: rgba(11, 8, 7, 0.82); }
+.barra-dentro {
+  max-width: var(--ancho); margin: 0 auto; padding: 14px var(--margen);
+  display: flex; align-items: center; gap: 16px;
+}
+.marca {
+  display: inline-flex; align-items: center; gap: 12px;
+  color: var(--texto); text-decoration: none;
+  font-family: var(--titulo); font-size: 1.5rem; letter-spacing: 0.02em; text-transform: uppercase;
+}
+.marca img { width: 40px; height: 40px; border-radius: 50%; box-shadow: 0 0 0 1px var(--linea-fuerte); }
+.marca:hover { text-decoration: none; }
+
+.menu-boton { display: none; }
+.menu {
+  margin-left: auto; display: flex; gap: 4px;
+}
+.menu a {
+  position: relative; padding: 8px 14px; border-radius: 999px;
+  color: var(--tenue); text-decoration: none; font-size: 0.92rem; font-weight: 500;
+  transition: color 160ms ease, background-color 160ms ease;
+}
+.menu a:hover { color: var(--texto); background: rgba(244, 236, 228, 0.06); }
+.menu a[aria-current="page"] { color: var(--noche); background: var(--neon); font-weight: 600; }
+
+@media (max-width: 1000px) {
+  .menu-boton {
+    display: inline-flex; align-items: center; gap: 10px; margin-left: auto;
+    padding: 10px 16px; border-radius: 999px; border: 1px solid var(--linea-fuerte);
+    background: transparent; color: var(--texto);
+    font: 600 0.9rem var(--cuerpo); cursor: pointer;
+    transition: transform 120ms ease, border-color 160ms ease;
+  }
+  .menu-boton:active { transform: scale(0.96); }
+  .menu-boton .rayas { position: relative; width: 16px; height: 10px; }
+  .menu-boton .rayas::before, .menu-boton .rayas::after {
+    content: ""; position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px;
+    background: currentColor; transition: transform 160ms var(--curva), top 160ms var(--curva);
+  }
+  .menu-boton .rayas::before { top: 0; }
+  .menu-boton .rayas::after { top: 8px; }
+  .menu-boton[aria-expanded="true"] .rayas::before { top: 4px; transform: rotate(45deg); }
+  .menu-boton[aria-expanded="true"] .rayas::after { top: 4px; transform: rotate(-45deg); }
+
+  .js .menu {
+    position: absolute; top: calc(100% + 8px); right: var(--margen); left: var(--margen);
+    flex-direction: column; gap: 2px; padding: 10px;
+    border: 1px solid var(--linea-fuerte); border-radius: 18px;
+    background: rgba(20, 14, 11, 0.97);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    opacity: 0; transform: translateY(-8px); visibility: hidden; pointer-events: none;
+    transition: opacity 160ms ease, transform 160ms var(--curva), visibility 0s linear 160ms;
+  }
+  .js .menu.abierto {
+    opacity: 1; transform: none; visibility: visible; pointer-events: auto;
+    transition: opacity 160ms ease, transform 160ms var(--curva), visibility 0s;
+  }
+  .js .menu a { padding: 14px 16px; font-size: 1rem; }
+  html:not(.js) .barra-dentro { flex-wrap: wrap; }
+  html:not(.js) .menu { margin-left: 0; width: 100%; flex-wrap: wrap; }
+}
+
+/* ---------- Botones ---------- */
+.boton {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 48px; padding: 12px 22px; border-radius: 999px;
+  font: 600 0.98rem/1.2 var(--cuerpo); text-decoration: none; cursor: pointer;
+  transition: transform 120ms ease, background-color 160ms ease, border-color 160ms ease,
+    color 160ms ease, box-shadow 200ms ease;
+}
+.boton:hover { text-decoration: none; }
+.boton:active { transform: scale(0.97); }
+.boton .flecha { display: inline-block; transition: transform 160ms var(--curva); }
+.boton:hover .flecha { transform: translateX(4px); }
+.boton-neon {
+  background: var(--neon); color: var(--noche);
+  box-shadow: 0 0 0 0 var(--neon-suave);
+}
+.boton-neon:hover { background: #ff8550; box-shadow: 0 0 0 6px var(--neon-suave), 0 10px 40px rgba(255, 107, 44, 0.35); }
+.boton-borde { border: 1px solid var(--linea-fuerte); color: var(--texto); background: rgba(244, 236, 228, 0.02); }
+.boton-borde:hover { border-color: var(--neon); color: var(--neon); }
+
+/* ---------- Fondo con humo, grano y retícula ---------- */
+.escenario { position: relative; isolation: isolate; overflow: hidden; }
+/* el humo se funde con el fondo en vez de cortarse en seco */
+.escenario::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 160px; z-index: -1; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(11, 8, 7, 0), var(--noche));
+}
+.humo, .grano, .reticula, .foco { position: absolute; inset: 0; pointer-events: none; }
+.humo { z-index: -3; }
+.humo span {
+  position: absolute; border-radius: 50%;
+  will-change: transform;
+}
+.humo .h1 {
+  width: 70vmax; height: 70vmax; right: -24vmax; top: -30vmax;
+  background: radial-gradient(closest-side, rgba(255, 107, 44, 0.42), rgba(255, 107, 44, 0) 70%);
+  animation: deriva-1 26s ease-in-out infinite alternate;
+}
+.humo .h2 {
+  width: 60vmax; height: 60vmax; left: -26vmax; bottom: -34vmax;
+  background: radial-gradient(closest-side, rgba(122, 29, 12, 0.75), rgba(122, 29, 12, 0) 70%);
+  animation: deriva-2 32s ease-in-out infinite alternate;
+}
+.humo .h3 {
+  width: 42vmax; height: 42vmax; left: 34%; top: 30%;
+  background: radial-gradient(closest-side, rgba(217, 119, 87, 0.22), rgba(217, 119, 87, 0) 70%);
+  animation: deriva-3 22s ease-in-out infinite alternate;
+}
+.grano {
+  z-index: -1; opacity: 0.07;
+  background-image: url("../img/grano.svg"); background-size: 240px;
+}
+.reticula {
+  z-index: -2;
+  background-image:
+    linear-gradient(rgba(244, 236, 228, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(244, 236, 228, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: radial-gradient(80% 70% at 60% 40%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(80% 70% at 60% 40%, #000 20%, transparent 75%);
+}
+.foco {
+  z-index: -2; opacity: 0; transition: opacity 400ms ease;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 107, 44, 0.12), transparent 70%);
+}
+.escenario:hover .foco { opacity: 1; }
+
+@keyframes deriva-1 { to { transform: translate(-10vmax, 8vmax) scale(1.15); } }
+@keyframes deriva-2 { to { transform: translate(12vmax, -6vmax) scale(1.2); } }
+@keyframes deriva-3 { 0% { transform: translate(0, 0) scale(0.9); } 100% { transform: translate(-14vmax, -10vmax) scale(1.25); } }
+
+/* ---------- Texto de entrada y botones juntos ---------- */
+.bajada { margin: 0 0 28px; max-width: 34em; font-size: clamp(1.05rem, 1.4vw, 1.2rem); color: var(--tenue); }
+.bajada strong { color: var(--texto); font-weight: 600; }
+.acciones { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* ---------- Pie ---------- */
+.pie { border-top: 1px solid var(--linea); padding: 40px 0 48px; color: var(--tenue); font-size: 0.9rem; }
+.pie .envoltura { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; }
+.pie p { margin: 0; }
+.pie nav { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+.pie nav a { color: var(--tenue); text-decoration: none; }
+.pie nav a:hover { color: var(--neon); }
+.pie .gigante {
+  flex-basis: 100%; margin: 0 0 12px; font-family: var(--titulo); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(4rem, 17vw, 15rem); line-height: 0.8; color: transparent;
+  -webkit-text-stroke: 1px var(--linea-fuerte); user-select: none;
+}
+
+/* ---------- Cabecera de páginas internas ---------- */
+.cabecera-pagina .envoltura { padding-top: clamp(56px, 10vw, 120px); padding-bottom: clamp(40px, 6vw, 72px); }
+.titular-pagina {
+  margin: 0; font-family: var(--titulo); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(4.2rem, 15vw, 12rem); line-height: 0.85;
+}
+.js .cabecera-pagina .titular-pagina, .js .cabecera-pagina .aparecer { animation: asomar 700ms var(--curva) both; }
+.js .cabecera-pagina .aparecer { animation-delay: 140ms; }
+.cabecera-pagina .bajada { margin-top: 24px; }
+
+
+/* ---------- Aparición al bajar ---------- */
+.js .revelar { opacity: 0; transform: translateY(28px); transition: opacity 700ms var(--curva), transform 700ms var(--curva); }
+.js .revelar.visto { opacity: 1; transform: none; }
+.js .revelar.retraso-1 { transition-delay: 90ms; }
+.js .revelar.retraso-2 { transition-delay: 180ms; }
+
+@keyframes subir { from { transform: translateY(105%); } to { transform: none; } }
+@keyframes asomar { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+
+/* ---------- Tamaños ---------- */
+@media (max-width: 560px) {
+  body { font-size: 1rem; }
+  .acciones .boton { flex: 1 1 100%; }
+  .etiqueta { letter-spacing: 0.12em; }
+}
+
+/* ---------- Sin movimiento si la persona lo pide ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important; transition-duration: 0.01ms !important; transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  .humo span { animation: none !important; }
+  .js .revelar { opacity: 1; transform: none; }
+  .foco { display: none; }
+}

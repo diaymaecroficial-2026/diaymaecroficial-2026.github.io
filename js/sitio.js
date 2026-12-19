@@ -55,7 +55,7 @@
       if (!lista.contains(e.target) && !boton.contains(e.target)) cerrar(false);
     });
     lista.addEventListener("focusout", function (e) {
-      if (window.matchMedia("(max-width: 760px)").matches && e.relatedTarget &&
+      if (window.matchMedia("(max-width: 1000px)").matches && e.relatedTarget &&
           !lista.contains(e.relatedTarget) && e.relatedTarget !== boton) cerrar(false);
     });
   }
@@ -69,22 +69,39 @@
     window.addEventListener("scroll", marcar, { passive: true });
   }
 
-  // Luz que sigue al puntero en la portada (solo con mouse y con movimiento permitido).
+  // Luz que sigue al puntero en las cabeceras (solo con mouse y con movimiento permitido).
   function foco() {
-    var escena = document.querySelector(".escenario");
-    if (!escena || sinMovimiento.matches || !window.matchMedia("(pointer: fine)").matches) return;
-    var pendiente = false, x = 0, y = 0;
-    escena.addEventListener("pointermove", function (e) {
-      var r = escena.getBoundingClientRect();
-      x = e.clientX - r.left;
-      y = e.clientY - r.top;
-      if (pendiente) return;
-      pendiente = true;
-      requestAnimationFrame(function () {
-        escena.style.setProperty("--mx", x + "px");
-        escena.style.setProperty("--my", y + "px");
-        pendiente = false;
+    if (sinMovimiento.matches || !window.matchMedia("(pointer: fine)").matches) return;
+    document.querySelectorAll(".escenario, .cabecera, body > .portada").forEach(function (escena) {
+      var pendiente = false, x = 0, y = 0;
+      escena.addEventListener("pointermove", function (e) {
+        var r = escena.getBoundingClientRect();
+        x = e.clientX - r.left;
+        y = e.clientY - r.top;
+        if (pendiente) return;
+        pendiente = true;
+        requestAnimationFrame(function () {
+          escena.style.setProperty("--mx", x + "px");
+          escena.style.setProperty("--my", y + "px");
+          pendiente = false;
+        });
       });
+    });
+  }
+
+  // Páginas de ia/: sus piezas aparecen al bajar sin tener que marcarlas una por una en el HTML.
+  // Si la sesión de IA agrega piezas con estas mismas clases, aparecen solas.
+  var AUTOMATICAS = [
+    ".claro .bloque > h2", ".claro .bloque > .intro", ".claro .bloque > p", ".claro .bloque > .comando",
+    ".piezas > li", ".puertas > li", ".temas > li", ".fichas > *", ".videos > *", ".lista-nov > li",
+    ".destacada", ".claro .redes > li", ".antes dl > div", ".pasos > li", "body > .comunidad"
+  ].join(",");
+  function marcarAutomaticas() {
+    document.querySelectorAll(AUTOMATICAS).forEach(function (el) {
+      if (el.classList.contains("revelar")) return;
+      var hermanos = Array.prototype.indexOf.call(el.parentNode.children, el) % 3;
+      el.classList.add("revelar");
+      if (hermanos) el.classList.add("retraso-" + hermanos);
     });
   }
 
@@ -94,6 +111,7 @@
     menu();
     barra();
     foco();
+    marcarAutomaticas();
     observar(document);
   });
 })();

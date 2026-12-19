@@ -7,10 +7,11 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#0b0807">
   <title>Diay Mae CR</title>
-  <meta name="description" content="Diay Mae CR: creador de contenido de Costa Rica con canales de día a día, videojuegos e inteligencia artificial.">
+  <meta name="description" content="Diay Mae CR: inteligencia artificial práctica desde Costa Rica. Herramientas, tutoriales y noticias, explicados paso a paso.">
   <link rel="icon" href="favicon.png">
   <link rel="preload" href="fuentes/big-shoulders-bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="fuentes/sora-variable.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/sitio.css">
   <script src="js/sitio.js"></script>
 </head>
@@ -23,10 +24,12 @@
       <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="rayas" aria-hidden="true"></span>Menú</button>
       <nav class="menu" id="menu" aria-label="Principal">
         <a href="index.html" aria-current="page">Inicio</a>
+        <a href="ia/skills/">Skills</a>
+        <a href="ia/videos/">Videos</a>
+        <a href="ia/novedades/">Novedades</a>
+        <a href="ia/guias/">Guías</a>
+        <a href="ia/comunidad/">Comunidad</a>
         <a href="desarrollos/">Desarrollos</a>
-        <a href="ia/">IA</a>
-        <a href="privacidad.html">Privacidad</a>
-        <a href="terminos.html">Términos</a>
       </nav>
     </div>
   </header>
@@ -47,7 +50,7 @@
 
         <div class="portada-pie">
           <div class="aparecer">
-            <p class="bajada">Creador de contenido de Costa Rica. Tres canales, tres temas: <strong>el día a día en el país</strong>, <strong>los videojuegos</strong> y <strong>la inteligencia artificial práctica</strong>.</p>
+            <p class="bajada">Inteligencia artificial práctica, desde Costa Rica: <strong>herramientas</strong>, <strong>tutoriales</strong> y <strong>noticias</strong>, explicados paso a paso.</p>
             <div class="acciones">
               <a class="boton boton-neon" href="desarrollos/">Ver desarrollos <span class="flecha" aria-hidden="true">→</span></a>
               <a class="boton boton-borde" href="ia/">Entrar a IA <span class="flecha" aria-hidden="true">→</span></a>
@@ -55,10 +58,9 @@
           </div>
           <nav class="aparecer-2" aria-label="En esta página">
             <ul class="indice">
-              <li><a href="#oficial"><span class="num">01</span><span class="nombre">Diay Mae CR</span><span class="flecha" aria-hidden="true">→</span></a></li>
-              <li><a href="#gaming"><span class="num">02</span><span class="nombre">Gaming</span><span class="flecha" aria-hidden="true">→</span></a></li>
-              <li><a href="#canal-ia"><span class="num">03</span><span class="nombre">IA</span><span class="flecha" aria-hidden="true">→</span></a></li>
-              <li><a href="#asistente-titulo"><span class="num">04</span><span class="nombre">Asistente y contacto</span><span class="flecha" aria-hidden="true">→</span></a></li>
+              <li><a href="#secciones"><span class="num">01</span><span class="nombre">Secciones</span><span class="flecha" aria-hidden="true">→</span></a></li>
+              <li><a href="#canal-ia"><span class="num">02</span><span class="nombre">IA</span><span class="flecha" aria-hidden="true">→</span></a></li>
+              <li><a href="#asistente-titulo"><span class="num">03</span><span class="nombre">Asistente y contacto</span><span class="flecha" aria-hidden="true">→</span></a></li>
             </ul>
           </nav>
         </div>
@@ -67,53 +69,81 @@
 
     <div class="cinta" aria-hidden="true">
       <div class="cinta-pista">
-        <p><span>Comida callejera</span><span>Lugares</span><span>Retos</span><span>Directos</span><span>PS5</span><span>Herramientas de IA</span><span>Tutoriales</span><span>Noticias</span></p>
-        <p><span>Comida callejera</span><span>Lugares</span><span>Retos</span><span>Directos</span><span>PS5</span><span>Herramientas de IA</span><span>Tutoriales</span><span>Noticias</span></p>
+        <p><span>Herramientas de IA</span><span>Tutoriales</span><span>Noticias</span><span>Paso a paso</span><span>Apps web</span><span>Demos</span><span>Código</span><span>Hecho en Costa Rica</span></p>
+        <p><span>Herramientas de IA</span><span>Tutoriales</span><span>Noticias</span><span>Paso a paso</span><span>Apps web</span><span>Demos</span><span>Código</span><span>Hecho en Costa Rica</span></p>
       </div>
     </div>
+
+    <section class="seccion" id="secciones" aria-labelledby="secciones-titulo">
+      <div class="envoltura">
+        <div class="seccion-cabeza revelar">
+          <div>
+            <p class="etiqueta">Secciones</p>
+            <h2 class="titulo-seccion" id="secciones-titulo">Cada cosa en <em>su página</em></h2>
+          </div>
+          <p>Skills, videos, novedades, guías, comunidad y desarrollos: entre directo a lo que busca.</p>
+        </div>
+
+        <ol class="secciones">
+          <li class="revelar"><a class="seccion-fila" href="ia/skills/">
+            <span class="seccion-num" aria-hidden="true">01</span>
+            <span class="seccion-nombre">Skills</span>
+            <span class="seccion-texto">Las skills que mostramos en el canal, por tema: qué hace cada una, qué pide y los pasos para instalarla.</span>
+            <img class="seccion-icono" src="ia/img/icono-7-skills.webp" alt="" width="96" height="96" loading="lazy">
+            <span class="flecha" aria-hidden="true">→</span>
+          </a></li>
+          <li class="revelar"><a class="seccion-fila" href="ia/videos/">
+            <span class="seccion-num" aria-hidden="true">02</span>
+            <span class="seccion-nombre">Videos</span>
+            <span class="seccion-texto">Reels cortos para entender Claude pieza por pieza, en el orden en que conviene aprenderlo.</span>
+            <img class="seccion-icono" src="ia/img/icono-5-artefactos.webp" alt="" width="96" height="96" loading="lazy">
+            <span class="flecha" aria-hidden="true">→</span>
+          </a></li>
+          <li class="revelar"><a class="seccion-fila" href="ia/novedades/">
+            <span class="seccion-num" aria-hidden="true">03</span>
+            <span class="seccion-nombre">Novedades</span>
+            <span class="seccion-texto">Lo más importante que llegó a Claude, explicado claro y con su fuente oficial. Se actualiza cada viernes.</span>
+            <img class="seccion-icono" src="ia/img/icono-1-chat.webp" alt="" width="96" height="96" loading="lazy">
+            <span class="flecha" aria-hidden="true">→</span>
+          </a></li>
+          <li class="revelar"><a class="seccion-fila" href="ia/guias/">
+            <span class="seccion-num" aria-hidden="true">04</span>
+            <span class="seccion-nombre">Guías</span>
+            <span class="seccion-texto">Las 8 piezas gratis de Claude, de la más básica a la más avanzada. Cada una lleva a la ayuda oficial.</span>
+            <img class="seccion-icono" src="ia/img/icono-4-proyectos.webp" alt="" width="96" height="96" loading="lazy">
+            <span class="flecha" aria-hidden="true">→</span>
+          </a></li>
+          <li class="revelar"><a class="seccion-fila" href="ia/comunidad/">
+            <span class="seccion-num" aria-hidden="true">05</span>
+            <span class="seccion-nombre">Comunidad</span>
+            <span class="seccion-texto">Muy pronto, un espacio para preguntar, compartir lo que va aprendiendo y proponer temas para los próximos videos.</span>
+            <img class="seccion-icono" src="ia/img/bot-01-de-pie.webp" alt="" width="96" height="96" loading="lazy">
+            <span class="flecha" aria-hidden="true">→</span>
+          </a></li>
+          <li class="revelar"><a class="seccion-fila" href="desarrollos/">
+            <span class="seccion-num" aria-hidden="true">06</span>
+            <span class="seccion-nombre">Desarrollos</span>
+            <span class="seccion-texto">Apps y herramientas que construimos para los videos, con su demo y su código en GitHub.</span>
+            <span class="seccion-icono seccion-codigo" aria-hidden="true">&lt;/&gt;</span>
+            <span class="flecha" aria-hidden="true">→</span>
+          </a></li>
+        </ol>
+      </div>
+    </section>
 
     <section class="seccion" aria-labelledby="canales-titulo">
       <div class="envoltura">
         <div class="seccion-cabeza revelar">
           <div>
-            <p class="etiqueta">Los canales</p>
-            <h2 class="titulo-seccion" id="canales-titulo">Tres canales, <em>tres temas</em></h2>
+            <p class="etiqueta">El canal</p>
+            <h2 class="titulo-seccion" id="canales-titulo">IA para <em>usar hoy</em></h2>
           </div>
-          <p>Cada canal tiene su propio tema y sus propias redes. Aquí están todos, con el enlace directo a cada una.</p>
+          <p>Probamos herramientas de inteligencia artificial, las explicamos paso a paso y contamos las novedades con ejemplos reales. Aquí están las redes del canal.</p>
         </div>
 
         <ol class="canales">
-          <li class="canal revelar" id="oficial">
-            <span class="canal-num" aria-hidden="true">01</span>
-            <div>
-              <h3 class="canal-nombre">Diay Mae CR</h3>
-              <p class="canal-texto">El día a día en Costa Rica: comida, lugares y retos.</p>
-            </div>
-            <ul class="redes" aria-label="Redes de Diay Mae CR">
-              <li><a href="https://www.youtube.com/@Diaymae-cr" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Diay Mae CR (se abre en otra pestaña)">YouTube</a></li>
-              <li><a href="https://www.tiktok.com/@diay.mae.cr" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Diay Mae CR (se abre en otra pestaña)">TikTok</a></li>
-              <li><a href="https://www.instagram.com/diay_mae_cr_oficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Diay Mae CR (se abre en otra pestaña)">Instagram</a></li>
-              <li><a href="https://www.facebook.com/DiaymaeCRoficial" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Diay Mae CR (se abre en otra pestaña)">Facebook</a></li>
-            </ul>
-          </li>
-
-          <li class="canal revelar" id="gaming">
-            <span class="canal-num" aria-hidden="true">02</span>
-            <div>
-              <h3 class="canal-nombre">Diay Mae CR <span class="apellido">Gaming</span></h3>
-              <p class="canal-texto">Directos y videos de videojuegos en PS5.</p>
-            </div>
-            <ul class="redes" aria-label="Redes de Diay Mae CR Gaming">
-              <li><a href="https://www.youtube.com/@DiayMaeCRGaming" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Diay Mae CR Gaming (se abre en otra pestaña)">YouTube</a></li>
-              <li><a href="https://kick.com/diaymaecrgaming" target="_blank" rel="noopener noreferrer" aria-label="Kick de Diay Mae CR Gaming (se abre en otra pestaña)">Kick</a></li>
-              <li><a href="https://www.tiktok.com/@diay.mae.cr.gaming" target="_blank" rel="noopener noreferrer" aria-label="TikTok de Diay Mae CR Gaming (se abre en otra pestaña)">TikTok</a></li>
-              <li><a href="https://www.instagram.com/diaymaecr_gaming/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Diay Mae CR Gaming (se abre en otra pestaña)">Instagram</a></li>
-              <li><a href="https://www.facebook.com/diaymaecrgaming" target="_blank" rel="noopener noreferrer" aria-label="Facebook de Diay Mae CR Gaming (se abre en otra pestaña)">Facebook</a></li>
-            </ul>
-          </li>
-
           <li class="canal revelar" id="canal-ia">
-            <span class="canal-num" aria-hidden="true">03</span>
+            <span class="canal-num" aria-hidden="true">01</span>
             <div>
               <h3 class="canal-nombre">Diay Mae CR <span class="apellido">IA</span></h3>
               <p class="canal-texto">Inteligencia artificial práctica: herramientas, tutoriales y noticias.</p>
@@ -184,8 +214,13 @@
       <p class="gigante" aria-hidden="true">Diay Mae CR</p>
       <p>© 2026 Diay Mae CR · Costa Rica</p>
       <nav aria-label="Pie de página">
+        <a href="ia/">Canal IA</a>
+        <a href="ia/skills/">Skills</a>
+        <a href="ia/videos/">Videos</a>
+        <a href="ia/novedades/">Novedades</a>
+        <a href="ia/guias/">Guías</a>
+        <a href="ia/comunidad/">Comunidad</a>
         <a href="desarrollos/">Desarrollos</a>
-        <a href="ia/">IA</a>
         <a href="privacidad.html">Privacidad</a>
         <a href="terminos.html">Términos</a>
       </nav>
