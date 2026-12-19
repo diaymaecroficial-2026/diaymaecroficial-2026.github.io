@@ -3,23 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0b0807">
   <title>Política de privacidad · Diay Mae CR</title>
   <meta name="description" content="Política de privacidad de Diay Mae CR Asistente.">
   <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="preload" href="fuentes/big-shoulders-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fuentes/sora-variable.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/sitio.css">
+  <script src="js/sitio.js"></script>
 </head>
 <body>
-  <header>
-    <img src="logo.webp" alt="Logo de Diay Mae CR">
-    <a class="marca" href="index.html">Diay Mae CR</a>
-    <nav aria-label="Principal">
-      <a href="index.html">Inicio</a>
-      <a href="privacidad.html" aria-current="page">Privacidad</a>
-      <a href="terminos.html">Términos</a>
-    </nav>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <div class="barra-dentro">
+      <a class="marca" href="index.html"><img src="logo.webp" alt="" width="40" height="40">Diay Mae CR</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="rayas" aria-hidden="true"></span>Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="desarrollos/">Desarrollos</a>
+        <a href="ia/">IA</a>
+        <a href="privacidad.html" aria-current="page">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main id="contenido" class="legal cabecera-legal">
     <h1>Política de privacidad</h1>
     <p class="actualizado">Diay Mae CR Asistente · Última actualización: 6 de diciembre de 2026</p>
 
@@ -64,23 +76,23 @@
     <h2>6. Servicios de Google y YouTube</h2>
     <p>
       La app usa los servicios de la API de YouTube. Al usarla se aplican los
-      <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a> y la
-      <a href="https://policies.google.com/privacy">Política de privacidad de Google</a>.
+      <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">Términos de servicio de YouTube</a> y la
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Política de privacidad de Google</a>.
     </p>
     <p>
       El uso y la transferencia de la información que la app recibe de las APIs de Google cumplen la
-      <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de las APIs de Google</a>,
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Política de Datos del Usuario de los Servicios de las APIs de Google</a>,
       incluidos los requisitos de uso limitado.
     </p>
     <p>
       El acceso se puede revocar en cualquier momento desde la
-      <a href="https://security.google.com/settings/security/permissions">página de permisos de la cuenta de Google</a>.
+      <a href="https://security.google.com/settings/security/permissions" rel="noopener noreferrer">página de permisos de la cuenta de Google</a>.
     </p>
 
     <h2>7. Meta y TikTok</h2>
     <p>
-      Para Facebook e Instagram se aplica la <a href="https://www.facebook.com/privacy/policy/">Política de privacidad de Meta</a>,
-      y para TikTok, la <a href="https://www.tiktok.com/legal/privacy-policy">Política de privacidad de TikTok</a>.
+      Para Facebook e Instagram se aplica la <a href="https://www.facebook.com/privacy/policy/" rel="noopener noreferrer">Política de privacidad de Meta</a>,
+      y para TikTok, la <a href="https://www.tiktok.com/legal/privacy-policy" rel="noopener noreferrer">Política de privacidad de TikTok</a>.
       El acceso se puede quitar desde la configuración de apps y sitios web de cada plataforma.
     </p>
 
@@ -108,15 +120,26 @@
       read his own analytics and reply to comments on his own posts. Data is processed on the owner's computer;
       access tokens are stored in the operating system's credential manager; nothing is sold or shared with third parties.
       Diay Mae CR Asistente's use and transfer of information received from Google APIs adheres to the
-      <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
+      <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">Google API Services User Data Policy</a>,
       including the Limited Use requirements. This app uses YouTube API Services; see the
-      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the
-      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at
-      <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.
+      <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">YouTube Terms of Service</a> and the
+      <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google Privacy Policy</a>. Access can be revoked at
+      <a href="https://security.google.com/settings/security/permissions" rel="noopener noreferrer">Google security settings</a>.
       Data deletion requests: <a href="mailto:diaymaecr.oficial@gmail.com">diaymaecr.oficial@gmail.com</a> (within 30 days).
     </section>
   </main>
 
-  <footer>© 2026 Diay Mae CR · Costa Rica</footer>
+  <footer class="pie">
+    <div class="envoltura">
+      <p class="gigante" aria-hidden="true">Diay Mae CR</p>
+      <p>© 2026 Diay Mae CR · Costa Rica</p>
+      <nav aria-label="Pie de página">
+        <a href="desarrollos/">Desarrollos</a>
+        <a href="ia/">IA</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

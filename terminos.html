@@ -3,23 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0b0807">
   <title>Términos de uso · Diay Mae CR</title>
   <meta name="description" content="Términos de uso de Diay Mae CR Asistente.">
   <link rel="icon" href="favicon.png">
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="preload" href="fuentes/big-shoulders-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="fuentes/sora-variable.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="css/sitio.css">
+  <script src="js/sitio.js"></script>
 </head>
 <body>
-  <header>
-    <img src="logo.webp" alt="Logo de Diay Mae CR">
-    <a class="marca" href="index.html">Diay Mae CR</a>
-    <nav aria-label="Principal">
-      <a href="index.html">Inicio</a>
-      <a href="privacidad.html">Privacidad</a>
-      <a href="terminos.html" aria-current="page">Términos</a>
-    </nav>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <div class="barra-dentro">
+      <a class="marca" href="index.html"><img src="logo.webp" alt="" width="40" height="40">Diay Mae CR</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="rayas" aria-hidden="true"></span>Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="index.html">Inicio</a>
+        <a href="desarrollos/">Desarrollos</a>
+        <a href="ia/">IA</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="terminos.html" aria-current="page">Términos</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main id="contenido" class="legal cabecera-legal">
     <h1>Términos de uso</h1>
     <p class="actualizado">Diay Mae CR Asistente · Última actualización: 6 de diciembre de 2026</p>
 
@@ -39,9 +51,9 @@
     <h2>3. Reglas de las plataformas</h2>
     <p>
       El uso de la app respeta los términos de cada plataforma, entre ellos los
-      <a href="https://www.youtube.com/t/terms">Términos de servicio de YouTube</a>, las
-      <a href="https://www.facebook.com/terms">Condiciones de Meta</a> y las
-      <a href="https://www.tiktok.com/legal/terms-of-service">Condiciones del servicio de TikTok</a>.
+      <a href="https://www.youtube.com/t/terms" rel="noopener noreferrer">Términos de servicio de YouTube</a>, las
+      <a href="https://www.facebook.com/terms" rel="noopener noreferrer">Condiciones de Meta</a> y las
+      <a href="https://www.tiktok.com/legal/terms-of-service" rel="noopener noreferrer">Condiciones del servicio de TikTok</a>.
       No se usa para enviar spam, comprar seguidores o vistas, ni automatizar interacciones falsas.
     </p>
 
@@ -68,6 +80,17 @@
     </section>
   </main>
 
-  <footer>© 2026 Diay Mae CR · Costa Rica</footer>
+  <footer class="pie">
+    <div class="envoltura">
+      <p class="gigante" aria-hidden="true">Diay Mae CR</p>
+      <p>© 2026 Diay Mae CR · Costa Rica</p>
+      <nav aria-label="Pie de página">
+        <a href="desarrollos/">Desarrollos</a>
+        <a href="ia/">IA</a>
+        <a href="privacidad.html">Privacidad</a>
+        <a href="terminos.html">Términos</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

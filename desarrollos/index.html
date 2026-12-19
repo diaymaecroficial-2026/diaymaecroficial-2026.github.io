@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#0b0807">
+  <title>Desarrollos · Diay Mae CR</title>
+  <meta name="description" content="Apps y herramientas de Diay Mae CR, con su demo, su código en GitHub y el video donde se explican.">
+  <link rel="icon" href="../favicon.png">
+  <link rel="preload" href="../fuentes/big-shoulders-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="../fuentes/sora-variable.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="../css/sitio.css">
+  <script src="../js/sitio.js"></script>
+  <script src="datos.js" defer></script>
+  <script src="../js/desarrollos.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <div class="barra-dentro">
+      <a class="marca" href="../index.html"><img src="../logo.webp" alt="" width="40" height="40">Diay Mae CR</a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu"><span class="rayas" aria-hidden="true"></span>Menú</button>
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="../index.html">Inicio</a>
+        <a href="./" aria-current="page">Desarrollos</a>
+        <a href="../ia/">IA</a>
+        <a href="../privacidad.html">Privacidad</a>
+        <a href="../terminos.html">Términos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="cabecera-pagina escenario" aria-labelledby="titulo">
+      <div class="humo" aria-hidden="true"><span class="h1"></span><span class="h2"></span><span class="h3"></span></div>
+      <div class="reticula" aria-hidden="true"></div>
+      <div class="foco" aria-hidden="true"></div>
+      <div class="grano" aria-hidden="true"></div>
+      <div class="envoltura">
+        <p class="etiqueta aparecer">Demos y código</p>
+        <h1 class="titular-pagina" id="titulo">Desarrollos</h1>
+        <p class="bajada aparecer">Apps y herramientas que construimos para los videos. Cada una trae su demo para probarla, su código en GitHub y el video donde la explicamos paso a paso.</p>
+      </div>
+    </section>
+
+    <div class="envoltura">
+      <div class="galeria" id="galeria" hidden></div>
+
+      <section class="vacio" id="vacio" aria-labelledby="vacio-titulo">
+        <div class="vacio-caja revelar">
+          <div>
+            <h2 class="pronto" id="vacio-titulo">Muy pronto</h2>
+            <p>Todavía no hay desarrollos publicados. Cada uno aparece aquí el día que sale su video.</p>
+            <div class="acciones">
+              <a class="boton boton-neon" href="../ia/">Mientras tanto, ver IA <span class="flecha" aria-hidden="true">→</span></a>
+              <a class="boton boton-borde" href="https://www.youtube.com/@diaymaecria" target="_blank" rel="noopener noreferrer" aria-label="Canal de IA en YouTube (se abre en otra pestaña)">Canal de IA en YouTube</a>
+            </div>
+          </div>
+          <ul class="ficha" aria-label="Qué trae cada desarrollo">
+            <li><span class="n" aria-hidden="true">01</span><span><strong>Demo</strong><span class="d">Para probarla en el navegador.</span></span></li>
+            <li><span class="n" aria-hidden="true">02</span><span><strong>Código en GitHub</strong><span class="d">Con su guía en español.</span></span></li>
+            <li><span class="n" aria-hidden="true">03</span><span><strong>Video</strong><span class="d">Cómo se hizo, de principio a fin.</span></span></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="envoltura">
+      <p class="gigante" aria-hidden="true">Diay Mae CR</p>
+      <p>© 2026 Diay Mae CR · Costa Rica</p>
+      <nav aria-label="Pie de página">
+        <a href="../index.html">Inicio</a>
+        <a href="../ia/">IA</a>
+        <a href="../privacidad.html">Privacidad</a>
+        <a href="../terminos.html">Términos</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
